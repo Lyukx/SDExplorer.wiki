@@ -1,4 +1,3 @@
-# SDExplorer Wiki
 **SDExplorer** (Sequence Diagram Explorer) is a flexible and lightweight tool for visualizing program's behavior. We take `traces` as input and draw Sequence Diagrams. We focus on the mission "Exploring large sequence diagrams and digging out the useful information".
 
 - [Project Homepage](https://lyukx.github.io/SDExplorer/)
