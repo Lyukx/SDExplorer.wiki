@@ -12,10 +12,26 @@ A guaranteed version of d3.js is `3.5.6`. You can simply import it using cdn:
 ```
 
 ## Installation
- - Download `sd.js` or `sd.min.js`.
+ - Download `sd.js` or `sd.min.js` from [release page](https://github.com/Lyukx/SDExplorer/releases/). Or build them from project. (See `Compile`)
  - Import it like this:
  ``` html
  <script src="{{ js directory }}/sd.js"></script>
 <!-- Or use a minimized file to speed up loading -->
  <script src="{{ js directory }}/sd.min.js"></script>
  ```
+
+## Compile
+Want to build `sd.js` or `sd.min.js` from souce code? Follow these steps:
+ - Clone the repository (you can also fork it into your account):
+```
+git clone https://github.com/Lyukx/SDExplorer
+```
+ - Make sure you have installed `node.js` and `npm` on your computer. If not, refer to [node.js](https://nodejs.org/en/) and [get-npm](https://www.npmjs.com/get-npm).
+ - Install reference
+```
+npm install
+```
+ - Run `prepublish` script to compile `sd.js` and `sd.min.js`!
+```
+npm run prepublish
+```
