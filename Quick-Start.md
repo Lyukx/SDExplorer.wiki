@@ -1,4 +1,8 @@
 This is a tutorial to show the basic usage of SDExplorer.
+
+To learn the basic features of SDExplorer, refer to [playground](https://lyukx.github.io/SDExplorer/playground.html).
+
+To build a large-scale Sequence Diagram, you can use our [template](https://github.com/Lyukx/template-of-SDExplorer)
 ## 1. Setup work environment.
 Download `sd.js` or `sd.min.js` from [release page](https://github.com/Lyukx/SDExplorer/releases). And create a project like follows:
 ```
@@ -71,8 +75,5 @@ graph.compress()
 // Decompress
 graph.decompress()
 ```
-
-## Learn more
-Want to try more case studies? We prepare a [playground](https://lyukx.github.io/SDExplorer/playground.html) for you!
 
 To learn more details, refer to the documents.
