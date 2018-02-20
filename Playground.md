@@ -1,9 +1,19 @@
 We prepare a [playground](https://lyukx.github.io/SDExplorer/playground.html) to show the basic behavior of SDExplorer. 
 
 ## Usage
- - Write traces in the left part.
- - Press `Generate` button to generate a sequence diagram.
- - Press `Compress` button to compress/decompress the diagram using loop summarization.
+ - Generate a sequence diagram:
+   - Write [traces](https://github.com/Lyukx/SDExplorer/wiki/Playground#trace-syntax) in the left text box.
+   - Press `Generate` button.
+ - Unfold/fold a group:
+   - Click folded group (**yellow** boxes) and group will be unfolded.
+   - Click unfolded group (box containing objects) and it will be folded.
+ - Compress a sequence diagram:
+   - Press `Compress` button to summarize the loops. And the button text will become `Decompress`.
+     - _(Note) fold/unfold operation is unusable after compressing._
+   - Press `Decompress` button to recover the initial sequence diagram.
+ - See the detail of messages:
+   - Double-click on a message and a hintbox will pop out.
+   - Double-click on the message again and it will disappear.
 
 ## Trace syntax
 To simplify the input of traces, we designed a simple language.
