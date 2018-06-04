@@ -20,9 +20,9 @@ Copy & paste the following code into `index.html`
 <!DOCTYPE html>
 <meta charset="utf-8">
 <body>
-    <div id="drawArea"></div>
+    <div id="sdexplorer"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.6/d3.min.js"></script>
-<script src="./public/javascript/sd.js"></script>
+<script src="../dest/sd.js"></script>
 <script>
 
 // 'type' attribute is optional. It can stand for class/package name in Java scenario
@@ -33,27 +33,44 @@ var objects = [{id: 0, name: "a", type: "A"},
 
 var groups = [{id: 4, objs: [2,3], name:"CD"}];
 
-// Messages with empty message contents and towards -1 are return messages
-var messages = [{id: 0, from: 0, to: 1, message: "foo()"},
-                {id: 1, from: 1, to: 2, message: "bar()"},
-                {id: 2, from: 2, to: 0, message: "hoge()"},
-                {id: 2, from: 2, to: -1, message: ""},
-                {id: 3, from: 2, to: 3, message: "hogehoge()"},
-                {id: 3, from: 2, to: -1, message: ""},
-                {id: 4, from: 2, to: 0, message: "hoge()"},
-                {id: 4, from: 2, to: -1, message: ""},
-                {id: 5, from: 2, to: 3, message: "hogehoge()"},
-                {id: 5, from: 2, to: -1, message: ""},
-                {id: 6, from: 2, to: 0, message: "hoge()"},
-                {id: 6, from: 2, to: -1, message: ""},
-                {id: 7, from: 2, to: 3, message: "hogehoge()"},
-                {id: 7, from: 2, to: -1, message: ""},
-                {id: 1, from: 1, to: -1, message: ""},
-                {id: 0, from: 0, to: -1, message: ""}];
+// Messages with 'return: true' attribute is return message
+var messages = [
+  {id: 0, from: 0, to: 1, message: "foo()"},
+  {id: 1, from: 1, to: 2, message: "bar()"},
+  {id: 2, from: 2, to: 0, message: "hoge()"},
+  {id: 2, from: 2, return: true},
+  {id: 3, from: 2, to: 3, message: "hogehoge()"},
+  {id: 3, from: 2, return: true},
+  {id: 4, from: 2, to: 0, message: "hoge()"},
+  {id: 4, from: 2, return: true},
+  {id: 5, from: 2, to: 3, message: "hogehoge()"},
+  {id: 5, from: 2, return: true},
+  {id: 6, from: 2, to: 0, message: "hoge()"},
+  {id: 6, from: 2, return: true},
+  {id: 7, from: 2, to: 3, message: "hogehoge()"},
+  {id: 7, from: 2, return: true},
+  {id: 1, from: 1, return: true},
+  {id: 0, from: 0, return: true}
+];
 
-var graph = new sd.SDViewer(objects, groups, messages, "drawArea");
+var loops = [
+  {
+    represent: [2, 3],
+    field: [2, 3, 4, 5, 6, 7],
+    repeat: 3
+  }
+];
+
+var graph = new sd.SDViewer({
+  objects: objects,
+  messages: messages,
+  groups: groups,
+  loops: loops,
+  drawAreaId: "sdexplorer"
+});
 </script>
 </body>
+
 ```
 ## 3. You got it!
 Open `index.html` in your browser and see the result!
