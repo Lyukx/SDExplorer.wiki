@@ -25,6 +25,12 @@ While using mongodb, put 3 kinds of data, `message`, `object` and `group` as inp
   //optional
   "count": <count>
 }
+// Loop format
+{
+  represent: [<message_id1>, <message_id2>, ...]
+  field: [<message_id1>, <message_id2>, ...]
+  repeat: <repeat_times>
+}
 ```
 The `count` attribute is optional, it is used in the template to fastly locate a message's location while search a message. There are several limitations while input them:
 - In SDExplorer, groups are regarded as special objects, so a group **cannot** have same id with any object. We suggest define group id after objects id. e.g. If there are 5 objects and 2 groups, then define object ids with `0 - 4`, group ids with `5 - 6`.
