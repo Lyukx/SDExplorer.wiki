@@ -30,10 +30,10 @@ The `count` attribute is optional, it is used in the template to fastly locate a
 - In SDExplorer, groups are regarded as special objects, so a group **cannot** have same id with any object. We suggest define group id after objects id. e.g. If there are 5 objects and 2 groups, then define object ids with `0 - 4`, group ids with `5 - 6`.
 - All messages have to be returned as SDExplorer shows the call-stack structure. A **return message** is needed for all messages. Return message has such a format:
 ```javascript
-// Return message of <message_id>
+// Return message of <message_id> has the attribute "return: true"
 {
-  "to": -1,
-  "message": "",
-  "id": <message_id>,
+  id: <message_id>,
+  from: <message_from>,
+  return: true
 }
 ```
