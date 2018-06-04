@@ -26,10 +26,12 @@ Copy & paste the following code into `index.html`
 <script>
 
 // 'type' attribute is optional. It can stand for class/package name in Java scenario
-var objects = [{id: 0, name: "a", type: "A"},
-               {id: 1, name: "b", type: "B"},
-               {id: 2, name: "c"},
-               {id: 3, name: "d"}];
+var objects = [
+  {id: 0, name: "a", type: "A"},
+  {id: 1, name: "b", type: "B"},
+  {id: 2, name: "c"},
+  {id: 3, name: "d"}
+];
 
 var groups = [{id: 4, objs: [2,3], name:"CD"}];
 
