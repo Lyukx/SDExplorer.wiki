@@ -22,7 +22,7 @@ Copy & paste the following code into `index.html`
 <body>
     <div id="sdexplorer"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.6/d3.min.js"></script>
-<script src="../dest/sd.js"></script>
+<script src="./public/javascript/sd.js"></script>
 <script>
 
 // 'type' attribute is optional. It can stand for class/package name in Java scenario
